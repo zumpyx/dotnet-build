@@ -16,15 +16,15 @@ SDK-style (.NET 5+/Core) tools ship as a single portable binary.
 
 | Tool | Repository | Framework | Engine | Status | Last Successful Build |
 |------|-----------|-----------|--------|--------|----------------------|
-| Rubeus | [Rubeus](https://github.com/GhostPack/Rubeus.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:57:02 |
-| Seatbelt | [Seatbelt](https://github.com/GhostPack/Seatbelt.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:57:18 |
-| SharpUp | [SharpUp](https://github.com/GhostPack/SharpUp.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:57:22 |
-| SharpHound | [SharpHound](https://github.com/BloodHoundAD/SharpHound.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:57:24 |
-| Certify | [Certify](https://github.com/GhostPack/Certify.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:58:11 |
-| ADSearch | [ADSearch](https://github.com/tomcarver16/ADSearch.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:58:24 |
-| SharpDPAPI | [SharpDPAPI](https://github.com/GhostPack/SharpDPAPI.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:58:29 |
-| SweetPotato | [SweetPotato](https://github.com/CCob/SweetPotato.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:58:36 |
-| SharpSCCM | [SharpSCCM](https://github.com/Mayyhem/SharpSCCM.git) | v4.8 | msbuild | ✅ Success | 11/30/2026 10:58:46 |
-| winPEAS | [winPEAS](https://github.com/peass-ng/PEASS-ng.git) | — | custom | ✅ Success | 11/30/2026 10:59:00 |
+| Rubeus | [Rubeus](https://github.com/GhostPack/Rubeus.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:54:14 |
+| Seatbelt | [Seatbelt](https://github.com/GhostPack/Seatbelt.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:54:31 |
+| SharpUp | [SharpUp](https://github.com/GhostPack/SharpUp.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:54:34 |
+| SharpHound | [SharpHound](https://github.com/BloodHoundAD/SharpHound.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:54:36 |
+| Certify | [Certify](https://github.com/GhostPack/Certify.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:55:24 |
+| ADSearch | [ADSearch](https://github.com/tomcarver16/ADSearch.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:55:35 |
+| SharpDPAPI | [SharpDPAPI](https://github.com/GhostPack/SharpDPAPI.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:55:40 |
+| SweetPotato | [SweetPotato](https://github.com/CCob/SweetPotato.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:55:46 |
+| SharpSCCM | [SharpSCCM](https://github.com/Mayyhem/SharpSCCM.git) | v4.8 | msbuild | ✅ Success | 12/07/2026 10:55:54 |
+| winPEAS | [winPEAS](https://github.com/peass-ng/PEASS-ng.git) | — | custom | ✅ Success | 12/07/2026 10:56:06 |
 
-_Last updated: 2026-11-30 11:02 UTC_
+_Last updated: 2026-12-07 10:58 UTC_
